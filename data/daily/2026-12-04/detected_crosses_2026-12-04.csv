@@ -1,0 +1,6 @@
+symbol,signal_type,cross_days_ago,avg_daily_volume_30d,market_cap,ema_21,ema_50,ema_200,current_price
+GE,golden,3,4.8,350.9,325.61,322.83,321.35,339.54
+ES,golden,3,3.1,27.1,71.18,69.91,69.64,71.87
+PNFP,death,0,1.6,14.2,97.29,98.01,98.05,93.94
+FBIN,golden,0,2.9,5.9,47.84,45.83,45.73,49.41
+OZK,death_st,0,1.4,5.0,48.76,48.84,48.9,46.76
