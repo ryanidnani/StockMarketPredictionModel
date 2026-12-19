@@ -1,0 +1,9 @@
+event_date,ticker,cross_type,probability,recommendation,entry_price,prudent_tp_price,max_tp_price,downside_return,stop_loss_price,recommended_actual_stop,return_prudent
+2026-12-10,QQQ,death,81.54,CONSIDER,653.69,624.4,595.12,-8.96,714.2,744.45,4.48
+2026-12-10,QQQM,death,75.57,CONSIDER,269.17,257.51,245.86,-8.66,288.58,298.28,4.33
+2026-12-10,XLC,golden_st,58.45,CONSIDER,111.34,125.9,133.73,-6.91,103.64,99.8,13.08
+2026-12-10,ITA,golden_st,38.89,AVOID,,,,,,,
+2026-12-10,CAG,death_st,36.98,AVOID,,,,,,,
+2026-12-10,VOYA,death_st,25.82,AVOID,,,,,,,
+2026-12-10,TAP,death_st,18.62,AVOID,,,,,,,
+2026-12-10,PNFP,death,13.69,AVOID,,,,,,,
