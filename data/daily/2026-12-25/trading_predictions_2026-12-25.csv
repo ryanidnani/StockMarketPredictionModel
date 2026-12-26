@@ -1,0 +1,3 @@
+event_date,ticker,cross_type,probability,recommendation,entry_price,prudent_tp_price,max_tp_price,downside_return,stop_loss_price,recommended_actual_stop,return_prudent
+2026-12-25,AMCR,death,36.57,AVOID,,,,,,,
+2026-12-25,VOD,golden,0.0,AVOID,,,,,,,
