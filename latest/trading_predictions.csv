@@ -1,3 +1,15 @@
 event_date,ticker,cross_type,probability,recommendation,entry_price,prudent_tp_price,max_tp_price,downside_return,stop_loss_price,recommended_actual_stop,return_prudent
-2026-12-25,AMCR,death,36.57,AVOID,,,,,,,
-2026-12-25,VOD,golden,0.0,AVOID,,,,,,,
+2026-12-28,TEL,golden,89.29,CONSIDER,221.27,252.46,275.09,-8.36,202.78,193.54,14.1
+2026-12-28,AMCR,death,52.36,CONSIDER,41.24,40.01,38.78,-5.98,44.24,45.75,2.99
+2026-12-28,WMB,golden,51.49,CONSIDER,74.21,83.49,89.19,-7.9,68.34,65.41,12.5
+2026-12-28,TPR,golden_st,38.95,AVOID,,,,,,,
+2026-12-28,SSNC,golden_st,31.4,AVOID,,,,,,,
+2026-12-28,AR,death,31.23,AVOID,,,,,,,
+2026-12-28,SUZ,death,28.73,AVOID,,,,,,,
+2026-12-28,CTRE,golden,19.3,AVOID,,,,,,,
+2026-12-28,SMFG,death,15.96,AVOID,,,,,,,
+2026-12-28,MAA,golden_st,15.62,AVOID,,,,,,,
+2026-12-28,EPD,golden_st,14.59,AVOID,,,,,,,
+2026-12-28,MUFG,death,11.4,AVOID,,,,,,,
+2026-12-28,STAG,golden_st,10.76,AVOID,,,,,,,
+2026-12-28,NMR,death,9.36,AVOID,,,,,,,
