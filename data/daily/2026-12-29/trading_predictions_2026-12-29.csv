@@ -1,0 +1,5 @@
+event_date,ticker,cross_type,probability,recommendation,entry_price,prudent_tp_price,max_tp_price,downside_return,stop_loss_price,recommended_actual_stop,return_prudent
+2026-12-29,EDV,death_st,15.56,AVOID,,,,,,,
+2026-12-29,ENB,golden_st,10.83,AVOID,,,,,,,
+2026-12-29,VSNT,golden,0.0,AVOID,,,,,,,
+2026-12-29,UDR,golden,0.0,AVOID,,,,,,,
