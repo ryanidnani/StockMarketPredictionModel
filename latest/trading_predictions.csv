@@ -1,5 +1,11 @@
 event_date,ticker,cross_type,probability,recommendation,entry_price,prudent_tp_price,max_tp_price,downside_return,stop_loss_price,recommended_actual_stop,return_prudent
-2026-12-29,EDV,death_st,15.56,AVOID,,,,,,,
-2026-12-29,ENB,golden_st,10.83,AVOID,,,,,,,
-2026-12-29,VSNT,golden,0.0,AVOID,,,,,,,
-2026-12-29,UDR,golden,0.0,AVOID,,,,,,,
+2026-12-30,MAS,death_st,70.86,CONSIDER,76.33,73.41,70.49,-7.65,82.06,84.92,3.83
+2026-12-30,PFG,death,44.18,AVOID,,,,,,,
+2026-12-30,ABT,golden_st,42.79,AVOID,,,,,,,
+2026-12-30,HD,death,38.64,AVOID,,,,,,,
+2026-12-30,IGV,golden_st,36.21,AVOID,,,,,,,
+2026-12-30,IRM,golden_st,35.97,AVOID,,,,,,,
+2026-12-30,STZ,death_st,32.62,AVOID,,,,,,,
+2026-12-30,PRMB,death_st,31.44,AVOID,,,,,,,
+2026-12-30,AOS,death_st,24.52,AVOID,,,,,,,
+2026-12-30,CM,death,15.08,AVOID,,,,,,,
