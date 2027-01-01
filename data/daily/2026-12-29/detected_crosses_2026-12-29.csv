@@ -1,0 +1,5 @@
+symbol,signal_type,cross_days_ago,avg_daily_volume_30d,market_cap,ema_21,ema_50,ema_200,current_price
+ENB,golden_st,0,4.0,110.3,48.03,47.97,49.75,49.64
+UDR,golden,0,3.5,12.2,37.3,36.66,36.63,38.3
+VSNT,golden,0,2.1,5.9,38.49,36.57,36.57,41.99
+EDV,death_st,3,1.7,,58.11,58.39,60.61,56.61
